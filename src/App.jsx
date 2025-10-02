@@ -35,8 +35,6 @@ import DesignImage from "./img/slider_saigak/designImg.svg";
 import UniformImg from "./img/slider_saigak/uniform.svg";
 import UniformImg2 from "./img/slider_saigak/uniform2.svg";
 
-import Vector from "./img/Vector.svg";
-
 function App() {
   const refSocial = useRef(null);
   const refDesign = useRef(null);
