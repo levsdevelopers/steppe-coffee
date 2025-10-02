@@ -1,0 +1,70 @@
+.slider {
+  width: 100%;
+  padding-top: 3.1rem;
+  padding-bottom: 3.1rem; /* можно уменьшить отступ снизу */
+  max-height: 400px;
+  height: 100%;
+}
+
+.slide {
+  background-position: center;
+  background-size: cover;
+  max-width: 600px; /* увеличиваем ширину */
+  height: 300px; /* увеличиваем высоту */
+}
+
+.slide img {
+  display: block;
+  width: 100%;
+  height: 100%; /* изображение занимает весь слайд */
+  object-fit: cover; /* сохраняем пропорции и обрезаем лишнее */
+  border-radius: 12px;
+}
+
+.controls {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.button {
+  color: #000;
+  width: 45px; /* увеличиваем кнопки */
+  height: 45px;
+  border-radius: 50%;
+  opacity: 0.8;
+  transition: 0.3s;
+  position: static !important;
+}
+
+.button::after {
+  font-size: 1.3rem; /* увеличиваем стрелки */
+  color: #fff;
+}
+
+.button:hover {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .slider {
+    width: 100%;
+    padding-top: 3.1rem;
+    padding-bottom: 1rem; /* уменьшим отступ, т.к. кнопки будут под слайдами */
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+
+  .button {
+    width: 30px;
+    height: 30px;
+  }
+
+  .slide {
+    background-position: center;
+    background-size: cover;
+    max-width: 400px;
+    height: 150px;
+  }
+}
